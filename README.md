@@ -4,7 +4,7 @@ A minimal browser homepage built with HTML, CSS, and vanilla JavaScript. Browse 
 
 ## Preview
 
-![Dark start page with a personal greeting, a live clock, and bookmark cards for Development, Cybersecurity, Social, and Utilities](./preview.webp)
+![Dark start page with a personal greeting, a live clock, and bookmark cards for Development, Cybersecurity, Social, and Utilities](./assets/preview.webp)
 
 ## Quick start
 
@@ -17,6 +17,8 @@ Open `index.html` in your browser. No build step or local server is required.
 
 ## Project layout
 
+- [assets/](./assets/) contains the preview screenshot.
+- [logo/](./logo/) contains the default avatar, also used as the browser tab icon.
 - [html/](./html/) contains the page markup and SVG icons.
 - [js/](./js/) contains the configuration and page logic.
 - [css/](./css/) contains the styles and font declarations.

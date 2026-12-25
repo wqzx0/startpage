@@ -2,7 +2,7 @@
 const startPage = {
   name: "YOUR NAME",
   profileLink: "", // Optional full URL, e.g. "https://github.com/your-name"
-  avatar: "avatar.svg", // Local image path relative to the project root
+  avatar: "logo/avatar.svg", // Local image path relative to the project root
   clockFormat: "24", // "12" or "24"
   background: {
     color: "#141414",
