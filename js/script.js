@@ -1,5 +1,6 @@
 "use strict";
 
+const projectRoot = new URL("../", document.currentScript.src);
 const $ = id => document.getElementById(id);
 function safeUrl(value) {
   try {
@@ -99,15 +100,15 @@ function applyAppearance() {
   const profileLink = safeUrl(startPage.profileLink);
   if (profileLink) $("brand").href = profileLink;
   document.querySelectorAll(".brand img, .portrait img").forEach(image => {
-    image.src = startPage.avatar;
+    image.src = new URL(startPage.avatar, projectRoot).href;
   });
-  document.querySelector('link[rel="icon"]').href = startPage.avatar;
+  document.querySelector('link[rel="icon"]').href = new URL(startPage.avatar, projectRoot).href;
 
   const { color, image, grid } = startPage.background;
   const root = document.documentElement;
   root.style.setProperty("--background", color);
   if (image) {
-    const path = JSON.stringify(new URL(image, document.baseURI).href);
+    const path = JSON.stringify(new URL(image, projectRoot).href);
     root.style.setProperty("--wallpaper", "linear-gradient(#0009, #0009), url(" + path + ")");
   }
   const [r, g, b] = color.slice(1).match(/../g).map(hex => parseInt(hex, 16));
