@@ -1,10 +1,12 @@
-# Startpage
+<h1 align="center">Startpage</h1>
 
-A minimal browser homepage built with HTML, CSS, and vanilla JavaScript. Browse all your bookmarks at once or select a category to focus on one group.
+<p align="center">A browser homepage with a live clock and bookmarks grouped by category.</p>
 
-## Preview
+<p align="center">HTML · CSS · JavaScript · <a href="https://github.com/wqzx0">WQZX</a></p>
 
-![Dark start page with a personal greeting, a live clock, and bookmark cards for Development, Cybersecurity, Social, and Utilities](./assets/preview.webp)
+<p align="center"><img src="./assets/preview.webp" alt="Dark start page with a personal greeting, a live clock, and bookmark cards for Development, Cybersecurity, Social, and Utilities"></p>
+
+Browse all your bookmarks at once or select a category to focus on one group.
 
 ## Quick start
 
