@@ -6,8 +6,6 @@
 
 <p align="center"><img src="./assets/preview.webp" alt="Dark start page with a personal greeting, a live clock, and bookmark cards for Development, Cybersecurity, Social, and Utilities"></p>
 
-Browse all your bookmarks at once or select a category to focus on one group.
-
 ## Quick start
 
 ```sh
@@ -16,14 +14,6 @@ cd startpage
 ```
 
 Open `index.html` in your browser. No build step or local server is required.
-
-## Project layout
-
-- [assets/](./assets/) contains the preview screenshot.
-- [logo/](./logo/) contains the default avatar, also used as the browser tab icon.
-- [html/](./html/) contains the page markup and SVG icons.
-- [js/](./js/) contains the configuration and page logic.
-- [css/](./css/) contains the styles and font declarations.
 
 The root `index.html` redirects to `html/index.html`. Avatar and wallpaper paths are relative to the project root.
 
